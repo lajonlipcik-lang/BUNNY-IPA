@@ -17,6 +17,12 @@ jobs:
       - name: Install XcodeGen
         run: brew install xcodegen
 
+      - name: Download fonts
+        run: |
+          base=https://raw.githubusercontent.com/google/fonts/main/ofl
+          curl -fsSL "$base/unbounded/Unbounded%5Bwght%5D.ttf" -o Sources/Unbounded.ttf
+          curl -fsSL "$base/onest/Onest%5Bwght%5D.ttf" -o Sources/Onest.ttf
+
       - name: Generate project
         run: xcodegen generate
 

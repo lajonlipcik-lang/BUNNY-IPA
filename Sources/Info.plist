@@ -17,5 +17,14 @@
     <array><string>UIInterfaceOrientationPortrait</string></array>
     <key>NSAppTransportSecurity</key>
     <dict><key>NSAllowsArbitraryLoads</key><false/></dict>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Bunny нужен доступ к фото, чтобы прикреплять снимки в чат и использовать их в Студии для генерации.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Bunny может сохранять сгенерированные изображения в вашу галерею.</string>
+    <key>UIAppFonts</key>
+    <array>
+        <string>Unbounded.ttf</string>
+        <string>Onest.ttf</string>
+    </array>
 </dict>
 </plist>
